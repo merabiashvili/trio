@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main_hero {
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100vh;
+}
+.div1 {
+    overflow: hidden;
+    background: url(png.png);
+    background-repeat:no-repeat ;
+    background-position: bottom right;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background-color: rgb(235, 235, 235);
+    width: 740px;
+    height: 322px;
+    border-radius: 10px;
+}
+.color {
+    background-color: rgb(199, 199, 199);
+    width: 245px;
+    height: 245px;
+    border-radius: 10px;
+}
+.div1 h3 {
+    margin-bottom: 20px;
+}
+.div2 {
+    margin-right: -200px;
+    background: url(png.png);
+    background-repeat:no-repeat ;
+    background-position: bottom right;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+    background-color: rgb(235, 235, 235);
+    width: 740px;
+    height: 322px;
+    border-radius: 10px;
+}
+.img1 img{
+    border-radius: 10px;
+    width: 245px;
+    height: 245px;
+    object-fit: cover;
+}
+.main_villian2 {
+    margin-bottom: 40px;
+    gap: 20px;
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+}
+.main_villian {
+    display: flex;
+    gap: 932px;
+    margin-bottom: 90px;
+}
+.main_villian h2 {
+    color: #0499DD;
+    margin-left: 440px;
+}
+.main_villian a {
+    color: black;
+}
+.main_villian3 {
+    display: flex;
+    justify-content: end;
+}
+.main_hero2 {
+    position: relative;
+    background: url(forest.jpg);
+    background-size: 120%;
+    background-position: 90% 90%;
+    width: 100%;
+    height: 640px;
+}
+.blur {
+    position: absolute;
+    right: 0;
+    width: 50%;
+    height: 100%;
+    backdrop-filter: blur(8px);
+    background-color: rgba(0, 0, 0, 0.4);
+}
+.blur h2 {
+    margin-bottom: 6px;
+    font-size: 24px;
+    color: white;
+}
+.blur h3 {
+    margin-bottom: 45px;
+    font-size: 14px;
+    color: #FFC700;
+}
+.blur label {
+    color: white;
+}
+.ins_blur {
+    display: flex;
+    flex-direction: column;
+    padding: 105px;
+    height: 100%;
+}
+.ins_blur form {
+    display: flex;
+    flex-direction: column;
+    
+}
+.ins_blur input {
+    margin-bottom: 45px;
+    color: white;
+    width: 360px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid white;
+}
+.ins_blur button {
+    margin-top: 38px;
+    color: white;
+    background: linear-gradient(to right, #0499DD, #17C1BC);
+    width: 230px;
+    height: 50px;
+    border-radius: 60px;
+}
+.footer_hero {
+    width: 100%;
+    height: 173px;
+    background-color: #EDEDED;
+    display: flex;
+    align-items: center;
+}
+.foot1 img {
+    margin-left: 200%;
+    width: 80px;
+    height: 114px;
+}
+.foot2 {
+    margin-left: 15%;
+    margin-right: 30%;
+    display: flex;
+    flex-direction: column;
+}
+.foot2 a {
+    color: black;
+    text-decoration: none;
+}
+.foot3 {
+    margin-right: 15%;
+    display: flex;
+    flex-direction: column;
+}
+.foot3 img {
+    height: 18px;
+    width: 18px;
+}
+.min_foot {
+    gap: 15px;
+    display: flex;
+}
+.min_foot a {
+    color: black;
+    text-decoration: none;
+}
+.foot4 {
+    display: flex;
+    flex-direction: column;
+}
+.trio {
+    width: 38.0000038146973;
+    height: 112.0000000000001;
+    top: 5777px;
+    left: 1104px;
+    angle: 90 deg;
+    opacity: 1;
+}
